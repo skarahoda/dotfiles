@@ -14,3 +14,6 @@ packages:
   brew:
   - name: VS Code
     cask: visual-studio-code
+  - name: T3 Code
+    cask: t3-code
+
